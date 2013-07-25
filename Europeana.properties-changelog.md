@@ -1,4 +1,4 @@
-==== 2012-10-25
+#### 2012-10-25
 remove displayPageUrl
 
 new properties:
@@ -21,7 +21,7 @@ description: Location of opt-out list, used by both api and portal. It should po
 example:
 api.optOutList=/home/peterkiraly/workspace/europeana/trunk/api/opt-out.list.txt
 
-==== 2012-10-29
+#### 2012-10-29
 
 new property:
 register-api.to
@@ -29,7 +29,7 @@ register-api.to
 example:
 register-api.to = api@europeana.eu
 
-==== 2012-11-15
+#### 2012-11-15
 
 new properties:
 
@@ -45,7 +45,7 @@ description: comma separated list of the suffixes of responsive images for the c
 example:
 portal.responsive.carousel.labels=_1,_2,_3,_4
 
-==== 2012-11-23
+#### 2012-11-23
 
 new property:
 portal.responsive.cache
@@ -55,7 +55,7 @@ Description: the absolute path of the responsive images generated in the index p
 example:
 portal.responsive.cache = /home/peterkiraly/Development/portal2/responsive-cache/
 
-==== 2012-11-26
+#### 2012-11-26
 
 New properties:
 
@@ -71,7 +71,7 @@ description: after N minute the responsive image cache will be rechecked against
 example:
 portal.responsive.cache.checkFrequencyInMinute = 5
 
-==== 2012-11-30
+#### 2012-11-30
 
 New property:
 portal.seeAlso.aggregation.N
@@ -85,7 +85,7 @@ portal.seeAlso.aggregation.1 = PROVIDER,DATA_PROVIDER
 
 It means, that the links to provider and data provider searches will be listed under the label of "Provider".
 
-==== 2012-12-07
+#### 2012-12-07
 
 New properties:
 
@@ -105,7 +105,7 @@ suffix in the URL
 example:
 static.page.in.versions = aboutus,sitemap,newcontent
 
-==== 2013-01-23
+#### 2013-01-23
 
 New properties:
 
@@ -116,7 +116,7 @@ description: provides a canonical name for portal server
 example:
 portal.server.canonical = http://www.europeana.eu/
 
-==== 2013-03-14
+#### 2013-03-14
 
 New properties:
 1) portal.sitemap.cache
@@ -126,7 +126,7 @@ description: provides a cache for generated Sitemap files. It should be a file s
 example:
 portal.sitemap.cache = /home/peterkiraly/Development/portal2/sitemap-cache/
 
-==== 2013-06-17
+#### 2013-06-17
 
 New properties for API logging. The logging is goes to MongoDB. Previously EDM record 
 store and API logging went to the same database, but since this database was behind load 
@@ -150,7 +150,7 @@ mongodb.apilog.dbname = apilog
 mongodb.apilog.username = europeana
 mongodb.apilog.password = culture
 
-===== 2013-07-01
+#### 2013-07-01
 
 The api-demo application and the api is using the properties mentioned below to connect.
 The first 3 were already in the properties, but have to be double checked to be correct.
