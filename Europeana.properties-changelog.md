@@ -137,18 +137,18 @@ API's purposes (logging, and authentiation in the future). So right now we have 
 the mongo settings with an '.apilog' extension. The old mongo settings remain the same,
 but we add the following new keys:
 
-mongodb.apilog.host -- host name or IP address
-mongodb.apilog.port -- port number
-mongodb.apilog.dbname -- logging database name (should be "apilog")
-mongodb.apilog.username -- user name for accessing the Mongo instance
-mongodb.apilog.password -- password
+* mongodb.apilog.host -- host name or IP address
+* mongodb.apilog.port -- port number
+* mongodb.apilog.dbname -- logging database name (should be "apilog")
+* mongodb.apilog.username -- user name for accessing the Mongo instance
+* mongodb.apilog.password -- password
 
 example:
-mongodb.apilog.host = record-management.eanadev.org
-mongodb.apilog.port = 33023
-mongodb.apilog.dbname = apilog
-mongodb.apilog.username = europeana
-mongodb.apilog.password = culture
+* mongodb.apilog.host = record-management.eanadev.org
+* mongodb.apilog.port = 33023
+* mongodb.apilog.dbname = apilog
+* mongodb.apilog.username = europeana
+* mongodb.apilog.password = culture
 
 #### 2013-07-01
 
@@ -158,16 +158,16 @@ The first 3 were already in the properties, but have to be double checked to be 
 The last 2 are used by both API and the API-DEMO, they should not point to localhost on
 any server! Only in local development machines.
 
-api2.url -- url of API including trailing /
-api2.key -- api2 demo key, not important on production 
-api2.secret -- api2 demo password, not required on production 
-api2.url.oauth.token -- complete url to API token service
-api2.url.oauth.authorize -- complete url to API authorisation service
+* api2.url -- url of API including trailing /
+* api2.key -- api2 demo key, not important on production 
+* api2.secret -- api2 demo password, not required on production 
+* api2.url.oauth.token -- complete url to API token service
+* api2.url.oauth.authorize -- complete url to API authorisation service
 
 EXAMPLES
-api2.url=http://preview.europeana.eu/api/
-api2.key=api2demo
-api2.secret=verysecret
-api2.url.oauth.token=http://preview.europeana.eu/api/oauth/token
-api2.url.oauth.authorize=http://preview.europeana.eu/api/oauth/authorize
+* api2.url=http://preview.europeana.eu/api/
+* api2.key=api2demo
+* api2.secret=verysecret
+* api2.url.oauth.token=http://preview.europeana.eu/api/oauth/token
+* api2.url.oauth.authorize=http://preview.europeana.eu/api/oauth/authorize
 
