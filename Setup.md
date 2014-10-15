@@ -49,7 +49,7 @@ The Mongo database is used to store the metadata of the records (in ESE/EDM form
 Tomcat is used as web server and servlet container for the application code to run in. The currently used version is 6.0.41, which isn’t available as a readily installable package and thus must be downloaded and unzipped from http://tomcat.apache.org/download-60.cgi:
 
 ```bash
-wget http://apache.mirror.hostmeester.nl/tomcat/tomcat-6/v6.0.41/bin/apache-tomcat-6.0.41.tar.gz
+wget http://mirrors.supportex.net/apache/tomcat/tomcat-6/v6.0.41/bin/apache-tomcat-6.0.41.tar.gz
 tar -xvvf apache-tomcat-6.0.41.tar.gz
 ```
 
