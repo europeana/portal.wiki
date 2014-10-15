@@ -7,3 +7,4 @@ More information can be found on the [Europeana Pro website](http://pro.european
 Europeana is an [internet portal](http://europeana.eu) that acts as an interface to millions of books, paintings, films, museum objects and archival records that have been digitised throughout Europe. The software is open source, and is available via [Europeana's Github](https://github.com/europeana/):
 * The [portal repository](https://github.com/europeana/portal/) (this one) provides the front-end  
 * The [API repository](https://github.com/europeana/api2/) provides the related data services such as the Application Programming Interface
+* The [CoreLib repository](https://github.com/europeana/corelib/) provides the underlying functionality for both the Portal and API
