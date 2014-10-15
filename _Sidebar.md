@@ -14,4 +14,4 @@
   * [[Properties|Source#wiki-Properties]]
 
 * [[Deploy]]
-  * [[Static files|Deploy#wiki-Deploy-Static_files]]
+  * [[Static files|Deploy#wiki-Static_files]]
