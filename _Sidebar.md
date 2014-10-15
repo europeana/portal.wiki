@@ -8,3 +8,10 @@
   * [[Mongo|Setup#wiki-Mongo]]
   * [[Tomcat|Setup#wiki-Tomcat]]
 
+* [[Source]]
+  * [[Version|Source#wiki-Version]]
+  * [[Configuration|Source#wiki-Configuration]]
+  * [[Properties|Source#wiki-Properties]]
+
+* [[Deploy]]
+  * [[Static files|Source#wiki-Deploy-Static_files]]
