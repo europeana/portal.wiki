@@ -1,3 +1,5 @@
+![](https://github.com/europeana/portal/blob/master/portal2/src/main/webapp/themes/default/images/europeana-logo-retina-2.png)
+
 ##  What is Europeana?
 Europeana is a catalyst for change in the world of cultural heritage.  Europeana’s mission is to create new ways for people to engage with their cultural history, whether it's for work, learning or pleasure.
 Europeana’s services are under constant development by content and technology projects, collectively referred to as the Europeana project group.
