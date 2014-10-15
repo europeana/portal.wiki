@@ -1,3 +1,5 @@
+<a name='Required-Software'/>
+## Required software
 The following software is required to successfully set up the portal application:
 
 ### Runtime
