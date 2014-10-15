@@ -17,7 +17,7 @@ psql
 
 then run the following commands on the psql prompt:
 ```sql
-CREATE USER europeana WITH PASSWORD 'culture';
+CREATE USER europeana WITH PASSWORD 'password';
 CREATE DATABASE europeana OWNER europeana;
 ```
 To check the database was created correctly, run the following commands in the psql shell:
