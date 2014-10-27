@@ -2,13 +2,15 @@
 ## Deploy
 To deploy the source code, use Maven to build each of the targets:
 
-* CoreLib: ``mvn clean install -DskipTests``
+* CoreLib: ``mvn clean install``
 * Portal
   * Minify the jsp files by running the following command in the ./portal2 subdirectory: ``mvn -f pom-minify.xml minify:minify package``
-  * ``mvn clean install -DskipTests``
+  * ``mvn clean install``
   * Copy the generated war file (``portal2/target/portal.war``) into the Tomcat ``webapps/`` directory
-* API: ``mvn clean install -DskipTests``
+* API: ``mvn clean install``
   * Copy the generated .war files (``api2-demo/target/api-demo.war`` and ``api2-war/target/api.war``) into the Tomcat ``webapps`` directory
+
+Note: add ``-DskipTests`` to the above maven commands to skip the unit tests
 
 <a name='Static_files'/> 
 ## Static files
