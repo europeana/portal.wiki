@@ -4,11 +4,14 @@
   * [[Required software|Environment#wiki-Required-Software]]
 
 * [[Setup]]
+  * [[PostGRES|Setup#wiki-PostGRES]]
+  * [[Mongo|Setup#wiki-Mongo]]
+  * [[Tomcat|Setup#wiki-Tomcat]]
 
 * [[Source]]
+  * [[Version|Source#wiki-Version]]
+  * [[Configuration|Source#wiki-Configuration]]
+  * [[Properties|Source#wiki-Properties]]
 
 * [[Deploy]]
-
-* [[User Manual]]
-  * [[Database tables|Environment#wiki-Database-tables]]
-  * [[Command line|Environment#wiki-Command-Line]]
+  * [[Static files|Deploy#wiki-Static_files]]
