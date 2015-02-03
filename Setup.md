@@ -65,7 +65,7 @@ export EUROPEANA_PROPERTIES=/data/portal2/etc/europeana.properties
 Note: The first option is to provide backward compatibility between the Java6 compiled code and Java7 runtime environment; this is to be removed in future versions.
 The europeana.properties file is described below. Its location may vary depending on the setup.
 
-To prevent having to export the variables every time the server is restarted, the above lines can also be added to the startup.sh file located in ./apache-tomcat-6.0.41/bin/
+To prevent having to export the variables every time the server is restarted, the above lines can also be added to the startup.sh file located in ./apache-tomcat-7.0.55/bin/
 
 For a production environment, the following additional configuration is recommended (note that </PATH/TO/> needs to be set as a valid path.
 
@@ -75,7 +75,7 @@ export CATALINA_OPTS="$CATALINA_OPTS -Xms4096m -Xmx4096m -XX:+CMSClassUnloadingE
 
 Start the server to see if it works:
 ```bash
-./apache-tomcat-6.0.41/bin/startup.sh
+./apache-tomcat-7.0.55/bin/startup.sh
 ```
 
 Visit http://localhost:8080/ in a browder and the message “It works!” should be visible.
