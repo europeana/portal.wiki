@@ -46,11 +46,11 @@ The Mongo database is used to store the metadata of the records (in ESE/EDM form
 
 <a name='Tomcat'/>
 ### Tomcat
-Tomcat is used as web server and servlet container for the application code to run in. The currently used version is 6.0.41, which isn’t available as a readily installable package and thus must be downloaded and unzipped from http://tomcat.apache.org/download-60.cgi:
+Tomcat is used as web server and servlet container for the application code to run in. The currently used version is 7.0.55, which isn’t available as a readily installable package and thus must be downloaded and unzipped from http://tomcat.apache.org/download-70.cgi:
 
 ```bash
-wget http://mirrors.supportex.net/apache/tomcat/tomcat-6/v6.0.41/bin/apache-tomcat-6.0.41.tar.gz
-tar -xvvf apache-tomcat-6.0.41.tar.gz
+wget http://archive.apache.org/dist/tomcat/tomcat-7/v7.0.55/bin/apache-tomcat-7.0.55.tar.gz
+tar -xvvf apache-tomcat-7.0.55.tar.gz
 ```
 
 A number of Tomcat configuration options need to be set. These can be provided as environment variables (using export in the same shell from which the Tomcat child process will be started), or added to the Tomcat configuration files. Both are shown below:
